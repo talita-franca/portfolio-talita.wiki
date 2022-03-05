@@ -16,15 +16,6 @@
 ![writer](https://github.com/talita-franca/portfolio-talita/blob/main/images.jpg)
 
 
-<div align="left">
-[https://www.youtube.com/watch?v=DqTITcMq68k](github)
-      <a href=" https://www.youtube.com/watch?v=DqTITcMq68k ">
-
-         <img src="https://img.youtube.com/vi/ the last part of my link /0.jpg" style="width:100%;">
-
-      </a>
-
-</div>
 
 [talita.sfranca@gmail.com](mailto:talita.sfranca@gmail.com)
 
