@@ -9,13 +9,13 @@
 ## Login
 1 - Ask for CPD to create a username and password
 
-2 - fill on the intranet blog link
+2 - Fill on the intranet blog link
 
 ## Create a new post 
 
 1 - Go to new post
 
-2 - In the title, write the name of the tv station that ask for the information or police station where the case was registered 
+2 - In the title, write the name of the tv station that ask for the information or police station where the case was registered and the readline 
 
 3 - On the box, copied the email sent 
 
