@@ -21,14 +21,16 @@
 
 4 - click the button add at the end of the page
 
+
+
 ## colored the post
 
-| color  | code | type  | 
-| ------------- | ------------- | ------------- | 
-| red  | tired |subjets with a big number of requests |
-| blue  | large |
-| red  | tired |
-| white  | large |
+| Color  | Type  | 
+| ------------- | ------------- | 
+| White | Day's report |
+| Yellow  | Follow |
+| Red  | Important news |
+| Blue | In deliberation |
 
 
 ![writer](https://github.com/talita-franca/portfolio-talita/blob/main/images.jpg)
