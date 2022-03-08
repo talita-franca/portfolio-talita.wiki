@@ -19,11 +19,13 @@
 
 3 - On the box, copied the email sent 
 
-4 - click the button add at the end of the page
+4 - Click the button add at the end of the page
 
-
+![Blog SSP](https://github.com/talita-franca/portfolio-talita/blob/main/Sem%20t%C3%ADtulo.png)
 
 ## colored the post
+
+In some cases, it will be necessary to color the post for the facilitation of the research during the day. 
 
 | Color  | Type  | 
 | ------------- | ------------- | 
@@ -32,9 +34,12 @@
 | Red  | Important news |
 | Blue | In deliberation |
 
+## Rescue topic
+1 - Click in rescue topic in the button on the page
 
-![writer](https://github.com/talita-franca/portfolio-talita/blob/main/images.jpg)
+2- Insert the date 
 
+3 - Write keywords 
 
 <div align="left">
       <a href="https://https://www.youtube.com/watch?v=DqTITcMq68k">
