@@ -7,9 +7,17 @@ This guide is for news interns of SSP's press office to learn how to use the blo
 
 **1 - [ Login ](#Login)**
 
-**2 - [Create a new post ](#Create-a-new-post)**
+**2 - [Create a new post](#Create-a-new-post)**
 
-**3. [ Rescue topic](#Rescue-topic)**
+2.1 - [Text structure](#Text-structure)
+
+2.2 - [Abreviations](#Abreviations)
+
+2.3 - [Rules of subjects and texts](#Rules-of-subjects-and-texts)
+
+2.4 - [Color posts](#Color-posts)
+
+**3 - [ Rescue topic](#Rescue-topic)**
 
 ## Login
 
