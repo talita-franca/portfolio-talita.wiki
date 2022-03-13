@@ -5,19 +5,11 @@ Sao Paulo's public safety (SSP) blog is a feature for intern use where the press
 
 This guide is for news interns of SSP's press office to learn how to use the blog of the organization.
 
-1. [ Login ](#Login)
+**1 - [ Login ](#Login)**
 
-2. [Create a new post ](#Create-a-new-post)
+**2 - [Create a new post ](#Create-a-new-post)**
 
-   - [ Text structure ](#Text-structure)
-
-   - [ Abreviations ](#Abreviations)
-
-   - [ Rules of subjects and texts ](#Rules-of-subjects-and-texts)
-
-   - [ Color posts ](#Color-posts)
-
-3. [ Rescue topic](#Rescue-topic)
+**3. [ Rescue topic](#Rescue-topic)**
 
 ## Login
 
