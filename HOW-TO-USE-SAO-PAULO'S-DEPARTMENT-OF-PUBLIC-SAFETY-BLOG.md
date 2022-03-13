@@ -1,18 +1,27 @@
 # OVERVIEW
-Sao Paulo's public safety blog is a feature for intern use where the press officers and interns registered all the press solicitations relate to the policies departments of the state, verifications, and answers given. In resume, all the activities of the entity should be there for research of the collaborators and safety proposes. 
+Sao Paulo's public safety (SSP) blog is a feature for intern use where the press officers and interns registered all the press solicitations relate to the policies departments of the state, verifications, and answers given. In resume, all the activities of the entity should be there for research of the collaborators and safety proposes. 
 
-## TARGET AUDIENCE
+## Target audience 
 
 This guide is for news interns of SSP's press office to learn how to use the blog of the organization.
 
-1 - [ Login ](#Login)
+1. [ Login ](#Login)
 
-2 - [ Adding a new post ](#Adding-a-new-post)
+2. [Create a new post ](#Create-a-new-post)
 
-3 - [Create a new post ](#Create-a-new-post)
+   - [ Text structure ](#Text-structure)
+
+   - [ Abreviations ](#Abreviations)
+
+   - [ Rules of subjects and texts ](#Rules-of-subjects-and-texts)
+
+   - [ Color posts ](#Color-posts)
+
+3. [ Rescue topic](#Rescue-topic)
 
 ## Login
-1 - Ask for CPD to create a username and password
+
+1 - Ask for your superior to create a username and password
 
 2 - Fill on the intranet blog link
 
@@ -30,7 +39,40 @@ This guide is for news interns of SSP's press office to learn how to use the blo
 
 5 - The interns haven't the edit tool liberated to review others' posts. If you saw a piece of information that needs correction, ask the help of one of the press officers.
 
-## Colored the post
+_**Text structure**_
+
+Apply the principles of writing that you are learning in college and add SSP texts rules.
+
+1 - Always begin with the lead - Who, when, where, what for the first paragraph.
+
+2 - Tell in a simple language a resume of the historic de case. 
+
+3 - In the last paragraph always inform where the case is registered and the official name of the crime in the documentation.
+
+_Example_
+
+
+
+_**Abreviations**_
+
+
+_**Rules of subjects and texts**_
+
+**1** - The press officer follows the rules of Brazilian law 13.869/19 of abuse of authority. For this reason, the texts **can not **have the following information:
+
+a) name of arrested or victims. The occupation and age are allowed. 
+
+b) personal data of them (address, number of documentations, criminal record, and others). When the case occurs in the address oh this person only shares the neighborhood.  
+
+**2** - The organization doesn't share information of the crimes below
+
+2.1 - suicide 
+
+2.2 - sexual violence
+
+2.3 - crimes involving minors, with some exceptions. Ask orientations for a superior. 
+
+_**Color posts**_
 
 In some cases, it will be necessary to color the post for the facilitation of the research during the day. 
 
@@ -41,28 +83,13 @@ In some cases, it will be necessary to color the post for the facilitation of th
 | Red  | Important news |
 | Blue | In deliberation |
 
-Other situations and the code for coloring can be searched in the documentation provided.
-
-### Rules of subjects and texts 
-
-1 - The press officer follow the rules of Brazilian law 13.869/19 of abuse of authority. For this reason, the texts **can not **have the following information:
-
-a) name of arrested or victims. The occupation and age are allowed. 
-
-b) personal data of them (address, number of documentations, criminal record, and others). When the case occurs in the address oh this person only shares the neighborhood.  
-
-2 - The organization doesn't share information of the crimes below
-
-2.1 - suicide 
-
-2.2 - sexual violence
-
-3.3 - crimes involving minors, with some exceptions. Ask orientations for a superior. 
+Other situations and the code for coloring can be searched in the [documentacion provides](https://github.com/talita-franca/portfolio-talita/blob/main/REGRAS%20PARA%20COLORIR%20O%20BLOG.doc).
 
 ## Rescue topic
+
 1 - Click in rescue topic in the button on the page
 
-2- Insert the date 
+2 - Insert the date 
 
 3 - Write keywords 
 
