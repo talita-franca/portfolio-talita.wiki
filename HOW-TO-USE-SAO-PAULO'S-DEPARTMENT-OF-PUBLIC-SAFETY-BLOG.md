@@ -1,21 +1,21 @@
 # OVERVIEW
-Sao Paulo's public safety (SSP) blog is a feature for intern use where the press officers and interns registered all the press solicitations relate to the policies departments of the state, verifications, and answers given. In resume, all the activities of the entity should be there for research of the collaborators and safety proposes. 
+São Paulo's public safety (SSP) blog is a feature for intern use where the press officers and interns registered all the press solicitations relate to the policies departments of the state, verifications, and answers given. In resume, all the activities of the entity should be there for research of the collaborators and safety proposes. 
 
 ## Target audience 
 
 This guide is for news interns of SSP's press office to learn how to use the blog of the organization.
 
-**1 - [ Login ](#Login)**
+**1 - [Login](#Login)**
 
 **2 - [Create a new post](#Create-a-new-post)**
 
-2.1 - [Text structure](#Text-structure)
+**2.1 - [Text structure](#Text-structure)**
 
-2.2 - [Abreviations](#Abreviations)
+**2.3 - [Abbreviations](#Abbreviations)**
 
-2.3 - [Rules of subjects and texts](#Rules-of-subjects-and-texts)
+**2.4 - [Rules of subjects and texts](#Rules-of-subjects-and-texts)**
 
-2.4 - [Color posts](#Color-posts)
+**2.5 - [Color posts](#Color-posts)**
 
 **3 - [ Rescue topic](#Rescue-topic)**
 
@@ -39,7 +39,7 @@ This guide is for news interns of SSP's press office to learn how to use the blo
 
 5 - The interns haven't the edit tool liberated to review others' posts. If you saw a piece of information that needs correction, ask the help of one of the press officers.
 
-_**Text structure**_
+Text structure
 
 Apply the principles of writing that you are learning in college and add SSP texts rules.
 
@@ -52,8 +52,7 @@ Apply the principles of writing that you are learning in college and add SSP tex
 _Example_
 
 
-
-_**Abreviations**_
+Abbreviations
 
 
 _**Rules of subjects and texts**_
@@ -83,7 +82,7 @@ In some cases, it will be necessary to color the post for the facilitation of th
 | Red  | Important news |
 | Blue | In deliberation |
 
-Other situations and the code for coloring can be searched in the [documentacion provides](https://github.com/talita-franca/portfolio-talita/blob/main/REGRAS%20PARA%20COLORIR%20O%20BLOG.doc).
+Other situations and the code for coloring can be searched in the [documentation provides](https://github.com/talita-franca/portfolio-talita/blob/main/REGRAS%20PARA%20COLORIR%20O%20BLOG.doc).
 
 ## Rescue topic
 
