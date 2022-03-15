@@ -5,6 +5,7 @@ São Paulo's public safety (SSP) blog is a feature for intern use where the pres
 
 This guide is for news interns of SSP's press office to learn how to use the blog of the organization.
 
+
 **1 - [Login](#Login)**
 
 **2 - [Create a new post](#Create-a-new-post)**
@@ -19,11 +20,14 @@ This guide is for news interns of SSP's press office to learn how to use the blo
 
 **3 - [ Rescue topic](#Rescue-topic)**
 
+
+
 ## Login
 
 1 - Ask for your superior to create a username and password
 
 2 - Fill on the intranet blog link
+
 
 ## Create a new post 
 
@@ -39,7 +43,9 @@ This guide is for news interns of SSP's press office to learn how to use the blo
 
 5 - The interns haven't the edit tool liberated to review others' posts. If you saw a piece of information that needs correction, ask the help of one of the press officers.
 
-Text structure
+
+
+_**Text structure**_
 
 Apply the principles of writing that you are learning in college and add SSP texts rules.
 
@@ -49,19 +55,29 @@ Apply the principles of writing that you are learning in college and add SSP tex
 
 3 - In the last paragraph always inform where the case is registered and the official name of the crime in the documentation.
 
+
 _Example_
 
+The police recovered 147 animals stolen in Vale do Paraíba, on Tuesday afternoon (27), at a farm on Estrada Municipal Capitão Oscar Francisco de Sales, in Caçapava.
 
-Abbreviations
+Agents from the municipal police station were informed by producers in the region about a place where there was a suspicion of having several animals with overlapping identification marks.
+
+In diligence at the address, 143 oxen and cows, three horses and a mule were found. At first, it was possible to identify some animals that still had the mark of a producer from São José dos Campos.
+
+The owner went to the city police station and recognized the animals. Those responsible for the pasture have been identified and are being investigated.
+
+The case was registered as a reception at the Caçapava Police Station. The animals were under the custody of one of the complainants until the origins were confirmed.
 
 
 _**Rules of subjects and texts**_
+
 
 **1** - The press officer follows the rules of Brazilian law 13.869/19 of abuse of authority. For this reason, the texts **can not **have the following information:
 
 a) name of arrested or victims. The occupation and age are allowed. 
 
 b) personal data of them (address, number of documentations, criminal record, and others). When the case occurs in the address oh this person only shares the neighborhood.  
+
 
 **2** - The organization doesn't share information of the crimes below
 
@@ -70,6 +86,8 @@ b) personal data of them (address, number of documentations, criminal record, an
 2.2 - sexual violence
 
 2.3 - crimes involving minors, with some exceptions. Ask orientations for a superior. 
+
+
 
 _**Color posts**_
 
@@ -83,6 +101,8 @@ In some cases, it will be necessary to color the post for the facilitation of th
 | Blue | In deliberation |
 
 Other situations and the code for coloring can be searched in the [documentation provides](https://github.com/talita-franca/portfolio-talita/blob/main/REGRAS%20PARA%20COLORIR%20O%20BLOG.doc).
+
+
 
 ## Rescue topic
 
