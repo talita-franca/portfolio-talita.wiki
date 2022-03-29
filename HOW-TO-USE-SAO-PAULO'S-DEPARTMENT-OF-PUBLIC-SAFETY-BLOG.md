@@ -112,11 +112,7 @@ Other situations and the code for coloring can be searched in the [documentation
 
 3 - Write keywords 
 
-<div align="left">
-      <a href="https://https://www.youtube.com/watch?v=DqTITcMq68k">
-         <img src="https://img.youtube.com/vi/DqTITcMq68k/0.jpg" style="width:100%;">
-      </a>
-</div>
+4 - Click on search, then find the topic you need and open
 
 [talita.sfranca@gmail.com](mailto:talita.sfranca@gmail.com)
 
