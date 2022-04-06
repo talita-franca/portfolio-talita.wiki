@@ -10,17 +10,15 @@ This guide is for news interns of SSP's press office to learn how to use the blo
 
 **2 - [Create a new post](#Create-a-new-post)**
 
-2.1 - [Text structure](#Text-structure)
+* Text structure
 
-2.2 - [Abbreviations](#Abreviations)
+* Abbreviations
 
-2.3 - [Rules of subjects and texts](#Rules-of-subjects-and-texts)
+* Rules of subjects and texts
 
-2.4 - [Color posts](#Color-posts)
+* Color posts
 
-**3 - [ Rescue topic](#Rescue-topic)**
-
-
+**3 - [Rescue topic](#Rescue-topic)**
 
 ## Login
 
@@ -51,7 +49,7 @@ Apply the principles of writing that you are learning in college and add SSP tex
 
 1 - Always begin with the lead - Who, when, where, what for the first paragraph.
 
-2 - Tell in a simple language a resume of the historic de case. 
+2 - Tell in simple language a resume of the historic de case. 
 
 3 - In the last paragraph always inform where the case is registered and the official name of the crime in the documentation.
 
@@ -76,7 +74,7 @@ _**Rules of subjects and texts**_
 
 a) name of arrested or victims. The occupation and age are allowed. 
 
-b) personal data of them (address, number of documentations, criminal record, and others). When the case occurs in the address oh this person only shares the neighborhood.  
+b) personal data of them (address, number of documentation, criminal record, and others). When the case occurs in the address oh this person only shares the neighborhood.  
 
 
 **2** - The organization doesn't share information of the crimes below
